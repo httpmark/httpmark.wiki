@@ -4,3 +4,8 @@ The process of the server dynamically spinning up a test agent instance takes ~1
 ## Reduce Subsequent Feedback Loop
 Whilst the aforementioned step is being performed, there is no visual feedback to the user. We should implement real-time progress of test agent setup (and test run) by providing a stdout-style interface as well as streaming of the RDP client to the server.
 
+## Implement Immutable Infrastructure
+Apart from spinning up a pre-defined AMI, current WebPagetest documents advocate a manual server setup. For those who don't wish to use the SaaS, we should instead provide a consumable instance that can be deployed in an immutable fashion - i.e Terraform.
+
+## Better Developer Experience
+We should encourage active development of the platform. To aid this, the development tools should make the experience as painless as possible - i.e containerised development, HMR in both the client bundle and in Node.

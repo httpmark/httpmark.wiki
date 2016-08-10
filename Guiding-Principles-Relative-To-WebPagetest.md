@@ -9,3 +9,6 @@ Apart from spinning up a pre-defined AMI, current WebPagetest documents advocate
 
 ## Better Developer Experience
 We should encourage active development of the platform. To aid this, the development tools should make the experience as painless as possible - i.e containerised development, HMR in both the client bundle and in Node.
+* Reliance of unit tests over integration tests wherever possible.
+* Linting
+* Type checking

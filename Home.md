@@ -6,5 +6,3 @@ WebAppTest is heavily inspired by [WebPageTest](http://webpagetest.org), a tool 
 
 The quickest way to get started with WebAppTest is to follow the setup instructions in the project [README.md](https://github.com/jameshopkins/webapptest/blob/master/README.md).
 
-_TODO: add setup examples... when it works :)_
-

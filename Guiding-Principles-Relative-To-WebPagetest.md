@@ -1,5 +1,5 @@
 ## Test Agents
-### Reduce Invocation Latency Of AMI Creation
+### Reduce Invocation Latency Of Agent Creation
 The process of the server dynamically spinning up a test agent instance takes ~15mins which is unacceptable. The initial setup includes installing browsers (even those that aren't needed within the scope of the test) and WPTDriver.
 
 ## Container-based Environments

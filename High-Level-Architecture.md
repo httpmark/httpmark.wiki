@@ -1,5 +1,5 @@
 ## Test Agents
-A test agent is represented by an AWS Lambda that comprises a [headless Chrome](https://chromium.googlesource.com/chromium/src/+/master/headless) instance which provides the interface in which to carry out the required test.
+A test agent is represented by an AWS ECS container [headless Chrome](https://chromium.googlesource.com/chromium/src/+/master/headless) instance which provides the interface in which to carry out the required test.
 
 ### Questions
 1. Seems like the only bindings interface into DevTools is a [C++ API](https://groups.google.com/a/chromium.org/forum/#!topic/headless-dev/9g4yNVAVVVg). Does this offer the capability to export HAR files, and other metrics from the Network?

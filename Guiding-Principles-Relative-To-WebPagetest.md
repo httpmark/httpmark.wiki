@@ -1,3 +1,31 @@
+## Out-of-date UX
+Clearly, not much UX though has gone into the current UI of WebPageTest. The current design:
+* is difficult to use
+* looks cheap
+
+### Resolution
+The WebAppTest UI will be engineered from the ground up to put the emphasis on great UX. In turn, this will make the platform as easy as possible to use.
+
+## Incredibly Slow Test Agent Startup Time
+The time it takes from submitting a test run to the test agent playing that test, is unacceptably slow.
+
+WebPageTest offers both a [public interface](https://www.webpagetest.org/) as well as [private instances in the form of AMIs](https://github.com/WPO-Foundation/webpagetest/blob/master/docs/EC2/Server%20AMI.md) The current process of running a test in a new region is:
+
+1. Creation of an EC2 instance in that region
+2. Installation of [WPT driver](https://sites.google.com/a/webpagetest.org/docs/private-instances#TOC-Test-Agent-configuration-wptdriver-) on that instance.
+3. Installation of the full suite of browsers, regardless of whether they have all been selected as test applicants.
+4. Run the test(s).
+
+This process can take upwards of 15 minutes.
+
+The public interface does take a shorter amount of time for this process to happen, due to it's custom test instance infrastructure (i.e all instances are constantly warm). However, given WebAppTest's slightly differently target demographic, this scenario isn't entirely applicable.
+
+### Resolution
+WebAppTest will:
+* Use containers rather than virtual machines for it's test agents
+* Proactively deploy the relevant infrastructure for test agents to every AWS region on initial installation (**private instance**)
+* Containers will originate from an image where all the relevant drivers and dependencies are pre-installed.
+
 ## Test Agents
 ### Reduce Invocation Latency Of Agent Creation
 The process of the server dynamically spinning up a test agent instance takes ~15mins which is unacceptable. The initial setup includes installing browsers (even those that aren't needed within the scope of the test) and WPTDriver.

@@ -1,14 +1,19 @@
+# Application Master
+## Specification
+
+
+## Responsibilities
+- Providing the UI in which to carry out the tests from.
+
+# Test Agent
+## Specification
+A test agent is a short-lived ECS container whose TTL is the duration of the test run. It is based on Ubuntu with Chromium and [XVFB](https://www.x.org/archive/X11R7.6/doc/man/man1/Xvfb.1.xhtml) which provides headless processing.
+
+Chromium is started up with a custom Chrome extension running. The extension is responsible for returning the relevant metrics based upon the test run configuration.
+
+## Responsibilities
+- Orchestrating the test run configuration passed into it from the [UI application](https://github.com/jameshopkins/webapptest/wiki/High-Level-Architecture/_edit#application-master)
+- Establishing a TCP connection back to the UI application to provide a stream in which to provide metrics.
+
 ## Test Agents
 A test agent is represented by an AWS ECS container [headless Chrome](https://chromium.googlesource.com/chromium/src/+/master/headless) instance which provides the interface in which to carry out the required test.
-
-### Questions
-1. Seems like the only bindings interface into DevTools is a [C++ API](https://groups.google.com/a/chromium.org/forum/#!topic/headless-dev/9g4yNVAVVVg). Does this offer the capability to export HAR files, and other metrics from the Network?
-
-## Communication Between Application Server And Test Agents
-The application incorporates a TCP server, which the Lambdas each call back to and connect to via a socket.
-
-### Questions
-1. Given tests will be session based for the time being, how do we ensure that test run streams outside that sessions aren't leaked and broadcast to a wider audience. Look at multi-casting?
-
-## In-browser Test Feedback
-A WebSocket is established between the application and browser.

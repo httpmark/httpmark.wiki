@@ -1,11 +1,11 @@
-# Application Master
+# Application (Master)
 ## Specification
 
 
 ## Responsibilities
 - Providing the UI in which to carry out the tests from.
 
-# Test Agent
+# Test Agent (Slave)
 ## Specification
 A test agent is a short-lived ECS container whose TTL is the duration of the test run. It is based on Ubuntu with Chromium and [XVFB](https://www.x.org/archive/X11R7.6/doc/man/man1/Xvfb.1.xhtml) which provides headless processing.
 

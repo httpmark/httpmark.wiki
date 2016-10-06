@@ -13,12 +13,25 @@ npm run dev:browser-start
 ```
 
 ## Test Agent
+### Build The Docker Image
+```bash
+cd agent && docker build -t test_agent .
+```
+
 ### Deploy Infrastructure
 **You don't need to perform this step unless you need test the integration between application UI and test agent**
-
 ```bash
-cd agent
+# You must ensure the follow environment variables are set:
+#
+# - AWS_ACCESS_KEY_ID: AWS access key ID
+# - AWS_SECRET_ACCESS_KEY: AWS secret access key
+# - TERRAFORM_STATE_S3_BUCKET_NAME: The name of an S3 bucket
+# - TERRAFORM_STATE_S3_BUCKET_KEY: The path in the bucket in which Terraform should look for the remote state file
 
-# 1. Build the Docker image
-docker build -t test_agent .
+# View execution plan
+./deploy.sh plan development
+
+# Apply execution plan
+./deploy.sh apply development
+
 ```

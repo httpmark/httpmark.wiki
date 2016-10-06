@@ -20,6 +20,3 @@ Chromium is started up with a custom Chrome extension running. The extension is 
 ## Responsibilities
 - Orchestrating the test run configuration passed into it from the [UI application](https://github.com/jameshopkins/webapptest/wiki/High-Level-Architecture/_edit#application-master)
 - Establishing a TCP connection back to the UI application to provide a stream in which to provide metrics.
-
-## Test Agents
-A test agent is represented by an AWS ECS container [headless Chrome](https://chromium.googlesource.com/chromium/src/+/master/headless) instance which provides the interface in which to carry out the required test.

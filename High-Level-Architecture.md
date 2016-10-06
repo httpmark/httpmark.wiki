@@ -16,6 +16,7 @@ Chromium is started up with a custom Chrome extension running. The extension is 
 2. The background page then does shit with navigation and the like
 3. A [content script](https://developer.chrome.com/extensions/content_scripts) feeds in-page metrics back to the [background page](https://developer.chrome.com/extensions/background_pages) through [message passing](https://developer.chrome.com/extensions/messaging).
 4. The background page then POSTs the metrics back to another local endpoint.
+5. `process.exit()` is invoked to terminate the running container.
 
 ## Responsibilities
 - Orchestrating the test run configuration passed into it from the [UI application](https://github.com/jameshopkins/webapptest/wiki/High-Level-Architecture/_edit#application-master)

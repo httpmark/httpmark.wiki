@@ -6,6 +6,11 @@ Clearly, not much UX though has gone into the current UI of WebPageTest. The cur
 ### Resolution
 The WebAppTest UI will be engineered from the ground up to put the emphasis on great UX. In turn, this will make the platform as easy as possible to use.
 
+## Manual Installation Of Private Instances
+WebPageTest does offer private instances in the form of AWS AMIs but these still require setup. Whilst WebAppTest will offer both a public interface in which to launch tests from, the main 'sell' are private instances. Therefore the process of configuring those private instances should be as painless as possible.
+
+We should aim for a one click deploy, by describing our entire infrastructure in code - using Terraform.
+
 ## Incredibly Slow Test Agent Startup Time
 The time it takes from submitting a test run to the test agent playing that test, is unacceptably slow.
 

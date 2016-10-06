@@ -32,9 +32,9 @@ To allow for a collaborative environment on a single AWS account, [remote state]
 # - TERRAFORM_STATE_S3_BUCKET_KEY: The path in the bucket in which Terraform should look for the remote state file
 
 # View execution plan
-./deploy.sh plan development
+bin/deploy.sh plan development
 
 # Apply execution plan
-./deploy.sh apply development
+bin/deploy.sh apply development
 
 ```

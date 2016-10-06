@@ -1,3 +1,5 @@
+**This is very likely not needed anymore since we're currently using a regular Chrome binary with XVFB**
+
 Since Lambdas run on [AWS Linux](https://aws.amazon.com/amazon-linux-ami/), we want to build Chromium on that distribution to rule out any cross-compatibility issues if we were to instead build on another.
 
 For this reason, a [Docker image of AWS Linux](https://hub.docker.com/r/jameshopkins/aws_linux/) has been built so Chromium can be built locally.

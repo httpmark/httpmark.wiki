@@ -16,5 +16,9 @@ npm run dev:browser-start
 ### Deploy Infrastructure
 **You don't need to perform this step unless you need test the integration between application UI and test agent**
 
-1. [Run it](https://github.com/jameshopkins/webapptest/wiki/Developer-Setup/_edit#run-the-ui-application)
-2. [Deploy the AWS infrastructure](https://github.com/jameshopkins/webapptest/wiki/Developer-Setup/_edit#run-the-ui-application) You don't need this step unless you're making changes to the 
+```bash
+cd agent
+
+# 1. Build the Docker image
+docker build -t test_agent .
+```

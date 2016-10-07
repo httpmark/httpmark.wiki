@@ -14,7 +14,6 @@ npm run dev:browser-start
 
 ## Test Agent
 ### Deploy Infrastructure
-**You don't need to perform this step unless you need test the integration between application UI and test agent**
 
 To allow for a collaborative environment on a single AWS account, [remote state](https://www.terraform.io/docs/state/remote/) is used.
 

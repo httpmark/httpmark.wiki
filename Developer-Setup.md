@@ -36,7 +36,7 @@ bin/deploy.sh apply development
 ### Build The Docker Image
 The image is built from the ECR repo.
 ```bash
-agent/infrastructure/bin/build-image.sh
+agent/infrastructure/bin/build-image.sh development
 ```
 You can test that it has been build properly by running
 ```bash

@@ -33,11 +33,10 @@ bin/deploy.sh apply development
 ```
 
 ### Build The Docker Image
-Pull down the image from the ECR repo and create a local tag of it
 ```bash
+# Pull down the image from the ECR repo and create a local tag of it
 agent/infrastructure/bin/build-image.sh development
-```
-You can test that it has been built successfully by running
-```bash
+
+# You can test that it has been built successfully by running
 docker run -it webapptest_agent_development:latest
 ```

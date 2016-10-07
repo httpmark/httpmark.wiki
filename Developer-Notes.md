@@ -2,6 +2,9 @@
 
 ## UI Application
 ```bash
+
+cd app
+
 # Create the Node HMR bundle
 npm run dev:server-start
 
@@ -18,6 +21,9 @@ npm run dev:browser-start
 To allow for a collaborative environment on a single AWS account, [remote state](https://www.terraform.io/docs/state/remote/) is used.
 
 ```bash
+
+cd agent
+
 # You must ensure the follow environment variables are set:
 #
 # - AWS_ACCESS_KEY_ID: AWS access key ID

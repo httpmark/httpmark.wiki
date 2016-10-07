@@ -38,7 +38,7 @@ The image is built from the ECR repo.
 ```bash
 agent/infrastructure/bin/build-image.sh development
 ```
-You can test that it has been build properly by running
+You can test that it has been built successfully by running
 ```bash
 docker run -it webapptest_agent_development:latest
 ```

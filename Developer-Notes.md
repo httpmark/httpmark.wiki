@@ -1,4 +1,4 @@
-# Steps
+# Setup
 
 ## UI Application
 ```bash

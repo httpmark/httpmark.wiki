@@ -13,11 +13,6 @@ npm run dev:browser-start
 ```
 
 ## Test Agent
-### Build The Docker Image
-```bash
-cd agent && docker build -t test_agent .
-```
-
 ### Deploy Infrastructure
 **You don't need to perform this step unless you need test the integration between application UI and test agent**
 
@@ -36,5 +31,10 @@ bin/deploy.sh plan development
 
 # Apply execution plan
 bin/deploy.sh apply development
+```
 
+### Build The Docker Image
+The image is built from the ECR repo.
+```bash
+agent/infrastructure/bin/build-image.sh
 ```

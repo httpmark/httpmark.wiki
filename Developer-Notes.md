@@ -10,9 +10,6 @@ npm run dev:server-start
 
 # Run the Node bundle - in a separate process
 node out/bundle.js
-
-# Create the browser HMR bundle - in a separate process
-npm run dev:browser-start
 ```
 
 ## Test Agent

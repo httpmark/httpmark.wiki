@@ -1,7 +1,6 @@
 ## Out-of-date UX
 Clearly, not much UX though has gone into the current UI of WebPageTest. The current design:
 * is difficult to use
-* looks cheap
 
 ### Resolution
 The WebAppTest UI will be engineered from the ground up to put the emphasis on great UX. In turn, this will make the platform as easy as possible to use.

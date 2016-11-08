@@ -2,9 +2,11 @@ A couple of us were asked to profile the performance of a client's web applicati
 
 * a private instance we can deploy at our convenience into existing cloud infrastructure
 * a method of testing in the context of different geographical regions. This would allow us to find potential patterns in the application loading time associated with the access location and the location of where the origin is deployed, if the request isn't routed in the correct manner.
-* a way view **at least** a 'waterfall view' of asset request/responses, so we can delve into the forensics of each asset transaction.
+* at the **very minimum** a 'waterfall view' of asset request/responses, so we can delve into the forensics of each asset transaction.
+* access to the underlying [HAR blob](http://www.softwareishard.com/blog/har-12-spec/) so it can be archived on other storage mediums.
+* an interface to allow [scripted testing](https://github.com/jameshopkins/webapptest/issues/18)
 
-A couple of us had been using the fantastic [WebPagetest](https://www.webpagetest.org/) to extensively profile a client web application. We 
+We decided to use [WebPagetest](https://www.webpagetest.org/). We were able to deploy a private instance relatively easily to our existing AWS infrastructure using the [provided EC2 AMIs](https://sites.google.com/a/webpagetest.org/docs/private-instances) (although we made the process even easier by offering it as [Terraform bundle](https://github.com/redbadger/webpagetest-aws-terraform). We did however, come across issues. Below, we've described the motivations for this project, relative to WebPagetest.
 
 ## Guiding Principles Relative To WebPagetest
 

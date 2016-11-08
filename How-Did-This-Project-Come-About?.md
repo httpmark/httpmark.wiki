@@ -1,3 +1,11 @@
+A couple of us were asked to profile the performance of a client's web application. We needed to do some research on existing tools. Our requirements were that the tool should offer:
+
+* a private instance we can deploy at our convenience into existing cloud infrastructure
+* a method of testing in the context of different geographical regions. This would allow us to find potential patterns in the application loading time associated with the access location and the location of where the origin is deployed, if the request isn't routed in the correct manner.
+* a way view **at least** a 'waterfall view' of asset request/responses, so we can delve into the forensics of each asset transaction.
+
+A couple of us had been using the fantastic [WebPagetest](https://www.webpagetest.org/) to extensively profile a client web application. We 
+
 ## Guiding Principles Relative To WebPagetest
 
 ### Out-of-date UX

@@ -14,7 +14,7 @@ A test agent is a short-lived ECS container whose TTL is the duration of the tes
 Chromium is started up with a custom Chrome extension running. The extension is responsible for returning the relevant metrics based upon the test run configuration.
 
 ### Chrome Extension Process
-[Details](https://github.com/jameshopkins/webapptest/tree/master/agent/chrome-extension)
+[Details](https://github.com/jameshopkins/webapptest/blob/master/agent/chrome-extension/README.md)
 
 ## Responsibilities
 - Orchestrating the test run configuration passed into it from the [UI application](https://github.com/jameshopkins/webapptest/wiki/High-Level-Architecture/_edit#application-master)

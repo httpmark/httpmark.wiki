@@ -4,7 +4,7 @@ A couple of us were asked to profile the performance of a client's web applicati
 * a method of testing in the context of different geographical regions. This would allow us to find potential patterns in the application loading time associated with the access location and the location of where the origin is deployed, if the request isn't routed in the correct manner.
 * at the **very minimum** a 'waterfall view' of asset request/responses, so we can delve into the forensics of each asset transaction.
 * access to the underlying [HAR blob](http://www.softwareishard.com/blog/har-12-spec/) so it can be archived on other storage mediums.
-* an interface to allow [scripted testing](https://github.com/jameshopkins/webapptest/issues/18)
+* an interface to allow [scripted testing](https://github.com/jameshopkins/httpmark/issues/18)
 
 We decided to use [WebPagetest](https://www.webpagetest.org/). We were able to deploy a private instance relatively easily to our existing AWS infrastructure using the [provided EC2 AMIs](https://sites.google.com/a/webpagetest.org/docs/private-instances) (although we made the process even easier by offering it as [Terraform bundle](https://github.com/redbadger/webpagetest-aws-terraform). We did however, come across issues. Below, we've described the motivations for this project, relative to WebPagetest.
 
@@ -15,10 +15,10 @@ Clearly, not much UX though has gone into the current UI of WebPageTest. The cur
 * is difficult to use
 
 #### Resolution
-The WebAppTest UI will be engineered from the ground up to put the emphasis on great UX. In turn, this will make the platform as easy as possible to use.
+The httpmark UI will be engineered from the ground up to put the emphasis on great UX. In turn, this will make the platform as easy as possible to use.
 
 ### Manual Installation Of Private Instances
-WebPageTest does offer private instances in the form of AWS AMIs but these still require setup. Whilst WebAppTest will offer both a public interface in which to launch tests from, the main 'sell' are private instances. Therefore the process of configuring those private instances should be as painless as possible.
+WebPageTest does offer private instances in the form of AWS AMIs but these still require setup. Whilst httpmark will offer both a public interface in which to launch tests from, the main 'sell' are private instances. Therefore the process of configuring those private instances should be as painless as possible.
 
 We should aim for a one click deploy, by describing our entire infrastructure in code - using Terraform.
 
@@ -34,10 +34,10 @@ WebPageTest offers both a [public interface](https://www.webpagetest.org/) as we
 
 This process can take upwards of 15 minutes.
 
-The public interface does take a shorter amount of time for this process to happen, due to it's custom test instance infrastructure (i.e all instances are constantly warm). However, given WebAppTest's slightly differently target demographic, this scenario isn't entirely applicable.
+The public interface does take a shorter amount of time for this process to happen, due to it's custom test instance infrastructure (i.e all instances are constantly warm). However, given httpmark's slightly differently target demographic, this scenario isn't entirely applicable.
 
 #### Resolution
-WebAppTest will:
+httpmark will:
 * Use containers rather than virtual machines for it's test agents
 * Proactively deploy the relevant infrastructure for test agents to every AWS region on initial installation (**private instance**)
 * Containers will originate from an image where all the relevant drivers and dependencies are pre-installed.

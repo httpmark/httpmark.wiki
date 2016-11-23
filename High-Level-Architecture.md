@@ -1,4 +1,4 @@
-![](https://s3-eu-west-1.amazonaws.com/webapptest-2/WebAppTest-architecture.png?X-Amz-Date=20161114T205824Z&X-Amz-Expires=300&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Signature=171084252c64986a8bc1f433a49601653dea13c91e48bd28bfb004e9402a609b&X-Amz-Credential=ASIAJYCH6FEN4V4NNARQ/20161114/eu-west-1/s3/aws4_request&X-Amz-SignedHeaders=Host&x-amz-security-token=FQoDYXdzEMb//////////wEaDP/QS5DHtpjPP1CaMiL6ATjsqnu5IUBEV/q9tSpUuUEancMuT3wZN1Y%2BgKdCeigCtz0/HmCNOfg0SHARzshA7pEhu9PCmJwW7t87RNhOSdbjkHPVJeCZaXhaubrTtLt7irERkjhKN1OVnjMqmWNx77hpvDxUNX9U8xwHmK9ahoaHitem6LczWhddUSLZ9qHtAJaMcc9aOvkm3M8bXAn%2B4wGcS%2BgMdiNmSs0Tb3q9WorsrQgyS57Z8S3gAP50i35MWp954tBgFeG/vQ5IOG8i4Xe8BC8/Th7hQhPBFbBcJXt1MtWYhgrYqbJwv3vV5zzG5NigXH4h%2B4bHm9bsEjTgsHB0s8qEzCYUwfIojceowQU%3D)
+![](https://s3-eu-west-1.amazonaws.com/webapptest-2/WebAppTest-architecture.png)
 
 # Application (Master)
 ## Specification
